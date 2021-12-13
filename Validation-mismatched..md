@@ -1,3 +1,4 @@
+Timeout of 1 minute or 300 generations
 ```
 ./runValidate.sh 
 Antwerp1 WARN: Some nodes are missing 1 < 6001 MATCH
